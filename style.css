@@ -1,0 +1,34 @@
+h1{
+    color: rgb(114, 11, 11);
+    text-align: left;
+}
+
+h2{
+    color: rgb(106, 20, 20);
+    font-style: italic;
+}
+ul{
+    color: rgb(76, 98, 197);
+}
+
+thead{
+    color: rgb(79, 6, 6);
+}
+
+#button1{
+    color: rgb(102, 9, 37);
+    margin-left: 5%;
+    border-radius: 20%;
+}
+
+td{
+    color: rgb(57, 83, 180);
+    background-color: rgb(154, 108, 198);
+    margin: 10%;
+}
+body{
+    background-color: rgb(225, 124, 0);
+    font-family:'Times New Roman';
+    font-style: italic;
+    margin-left: 50%;
+}
